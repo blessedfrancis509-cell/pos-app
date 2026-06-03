@@ -1,0 +1,6 @@
+{
+  "name": "POS Profit Calculator",
+  "description": "An offline-first transaction tracker, expense log, and ledger for POS agents to calculate daily profits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
